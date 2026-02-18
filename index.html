@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitness Planner</title>
+
+  <!-- Fonts (reuse your system) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div>
+        <div>
+            <h1>Fitness Planner</h1>
+            <h3>Select Your level and Plan Your Week</h3>
+        </div>
+        <div>
+            <h3>Select Fitness Level</h3>
+            <button>Beginner</button>
+            <button>Intermediate</button>
+            <button>Advanced</button>
+        </div>
+        <div>
+            <h3>Weekly Workout</h3>
+            <button>Day 1</button>
+            <button>Day 2</button>
+            <button>Day 3</button>
+            <button>Day 4</button>
+            <button>Day 5</button>
+            <button>Day 6</button>
+            <button>Day 7</button>
+            <h4>Select a level and a day to see workouts</h4>
+        </div>
+        <div>
+            <h3>BMI Calculator</h3>
+            <input type="number" placeholder="Height (cm)" id="heightInput">
+            <input type="number" placeholder="Weight (kg)" id="weightInput">
+            <button onclick="calculateBMI()">Calculate BMI</button>
+            <p id="bmiResult"></p>
+        </div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
